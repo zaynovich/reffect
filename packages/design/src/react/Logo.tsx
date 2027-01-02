@@ -25,8 +25,11 @@ const OUTLINE = [
 ];
 
 export type LogoSize = keyof typeof SIZES | number;
-/** `filled`: the product and app. `outline`: the company (footer, structured data). `color`: kept for later use. */
-export type LogoVariant = 'filled' | 'outline' | 'color';
+/** Piece fills of the tinted mark, in the order of the paths: bottom, left, top. */
+const TINTS = ['var(--color-crimson)', 'var(--color-cyan)', 'var(--color-logo-amber)'];
+
+/** `tinted`: filled with the brand colours, for the landing page's first screen. `filled`: the product and app. `outline`: the company (footer, structured data). `color`: kept for later use. */
+export type LogoVariant = 'filled' | 'outline' | 'tinted' | 'color';
 
 type Props = {
   /** A preset (xxs, xs, sm, md, lg, xl, xxl) or any pixel size. The wordmark and line width follow it. */
@@ -74,10 +77,10 @@ export function Logo({ size = 'md', variant = 'filled', stroke, wordmark = false
           stroke="currentColor"
           strokeWidth={width}
           strokeLinejoin="round"
-          style={{ fill: variant === 'filled' ? 'color-mix(in oklab, currentColor 34%, var(--color-canvas))' : 'none' }}
+          style={{ fill: variant !== 'outline' ? 'color-mix(in oklab, currentColor 34%, var(--color-canvas))' : 'none' }}
         >
-          {OUTLINE.map((d) => (
-            <path key={d} d={d} />
+          {OUTLINE.map((d, i) => (
+            <path key={d} d={d} style={variant === 'tinted' ? { fill: TINTS[i] } : undefined} />
           ))}
         </g>
       )}

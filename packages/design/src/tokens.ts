@@ -34,6 +34,7 @@ export const color = {
   onCrimson: '#FFFFFF',
 
   logoCore: '#FFFFFF', // the middle of the mark
+  logoAmber: '#FFA000', // the top piece of the tinted mark: deeper than amber, so it holds on white
   focus: '#00C2FF', // focus rings and selected marks
 
   white: '#FFFFFF',
