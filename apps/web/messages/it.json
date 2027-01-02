@@ -4,6 +4,7 @@
     "description": "Diamotion: Taglia, aggiungi testo ed effetti ed esporta nel browser. Senza registrazione."
   },
   "home": {
+    "support": "Sostienici su",
     "tagline": "Montaggio video professionale per creator.",
     "openStudio": "Apri Studio",
     "preview": "Il tuo momento, il tuo montaggio",
@@ -96,7 +97,6 @@
     "sitemap": "Mappa del sito",
     "terms": "Condizioni d’uso",
     "privacy": "Informativa sulla privacy",
-    "rights": "Tutti i diritti riservati.",
     "project": "Progetto",
     "about": "Informazioni",
     "changelog": "Novità",

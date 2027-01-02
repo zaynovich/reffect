@@ -37,7 +37,7 @@ export function Footer() {
           </>)}
         </div>
         <div className="mt-16 flex flex-wrap items-center justify-between gap-4">
-          <p className="text-xs text-fg-subtle"><bdi dir="ltr">© {new Date().getFullYear()} Diamotion.</bdi> {t('rights')}</p>
+          <p className="text-xs text-fg-subtle"><bdi dir="ltr">© {new Date().getFullYear()} Diamotion.</bdi></p>
           <SocialLinks />
         </div>
       </div>

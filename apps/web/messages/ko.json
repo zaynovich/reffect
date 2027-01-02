@@ -4,6 +4,7 @@
     "description": "Diamotion (다이아모션): 브라우저에서 자르고 텍스트와 효과를 넣어 내보내세요. 가입 없이."
   },
   "home": {
+    "support": "응원하기",
     "tagline": "크리에이터를 위한 전문 동영상 편집.",
     "openStudio": "스튜디오 열기",
     "preview": "당신의 순간, 당신의 편집",
@@ -96,7 +97,6 @@
     "sitemap": "사이트맵",
     "terms": "이용약관",
     "privacy": "개인정보 처리방침",
-    "rights": "모든 권리 보유.",
     "project": "프로젝트",
     "about": "소개",
     "changelog": "업데이트",

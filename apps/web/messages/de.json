@@ -4,6 +4,7 @@
     "description": "Diamotion: Schneiden, Text und Effekte hinzufügen und exportieren – im Browser, ohne Konto."
   },
   "home": {
+    "support": "Unterstütze uns auf",
     "tagline": "Professioneller Videoschnitt für Creator.",
     "openStudio": "Studio öffnen",
     "preview": "Dein Moment, dein Schnitt",
@@ -96,7 +97,6 @@
     "sitemap": "Sitemap",
     "terms": "Nutzungsbedingungen",
     "privacy": "Datenschutz",
-    "rights": "Alle Rechte vorbehalten.",
     "project": "Projekt",
     "about": "Über uns",
     "changelog": "Änderungen",

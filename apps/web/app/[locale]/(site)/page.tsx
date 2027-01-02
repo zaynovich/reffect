@@ -6,6 +6,7 @@ import { use } from 'react';
 import { routing } from '@/i18n/routing';
 import { Reveal } from '@/app/_components/Reveal';
 import { EditorPreview } from '@/app/_components/EditorPreview';
+import { ProductHuntButton } from '@/app/_components/ProductHuntButton';
 import { StudioButton } from '@/app/_components/StudioButton';
 import { ToolStack } from '@/app/_components/ToolStack';
 
@@ -39,8 +40,9 @@ export default function Home({ params }: { params: Promise<{ locale: string }> }
           <h1 className="headline text-fg max-w-3xl text-5xl leading-[1.15] font-semibold text-balance sm:text-6xl">{t('headline')}</h1>
           <p className="text-fg/55 max-w-xl text-base leading-relaxed font-normal text-balance sm:text-lg">{t('sub')}</p>
         </Reveal>
-        <Reveal delay={0.16}>
+        <Reveal delay={0.16} className="flex flex-wrap items-center justify-center gap-3">
           <StudioButton label={t('openStudio')} />
+          <ProductHuntButton label={t('support')} />
         </Reveal>
       </section>
 
