@@ -4,6 +4,7 @@
     "description": "Diamotion: Corte, adicione texto e efeitos e exporte no navegador. Sem cadastro."
   },
   "home": {
+    "support": "Apoie-nos no",
     "tagline": "Edição de vídeo profissional para criadores.",
     "openStudio": "Abrir o Estúdio",
     "preview": "Seu momento, sua edição",
@@ -96,7 +97,6 @@
     "sitemap": "Mapa do site",
     "terms": "Termos de Uso",
     "privacy": "Política de Privacidade",
-    "rights": "Todos os direitos reservados.",
     "project": "Projeto",
     "about": "Sobre",
     "changelog": "Novidades",

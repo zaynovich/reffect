@@ -4,6 +4,7 @@
     "description": "Diamotion: Coupez, ajoutez du texte et des effets, puis exportez dans votre navigateur. Sans inscription."
   },
   "home": {
+    "support": "Soutenez-nous sur",
     "tagline": "Le montage vidéo professionnel pour les créateurs.",
     "openStudio": "Ouvrir le Studio",
     "preview": "Votre moment, votre montage",
@@ -96,7 +97,6 @@
     "sitemap": "Plan du site",
     "terms": "Conditions d’utilisation",
     "privacy": "Confidentialité",
-    "rights": "Tous droits réservés.",
     "project": "Projet",
     "about": "À propos",
     "changelog": "Nouveautés",

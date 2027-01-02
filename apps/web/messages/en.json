@@ -4,6 +4,7 @@
     "description": "Diamotion: Cut, add text and effects, and export in your browser. No sign-up."
   },
   "home": {
+    "support": "Support us on",
     "tagline": "Professional video editing for creators.",
     "openStudio": "Open Studio",
     "preview": "Your moment, your cut",
@@ -96,7 +97,6 @@
     "sitemap": "Sitemap",
     "terms": "Terms of Use",
     "privacy": "Privacy Policy",
-    "rights": "All rights reserved.",
     "project": "Project",
     "about": "About",
     "changelog": "Changelog",
