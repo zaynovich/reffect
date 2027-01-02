@@ -57,7 +57,7 @@ export function ToolStack() {
         whileHover={{ scale: 1.06 }}
         transition={tokens.spring}
       >
-        <Logo size="lg" />
+        <Logo size="lg" variant="tinted" />
       </motion.span>
       <Tool icon="effects" open={open || !!reduce} />
       <Tool icon="audio" open={open || !!reduce} />
