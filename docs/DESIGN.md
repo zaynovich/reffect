@@ -81,7 +81,7 @@ are for drawing over footage only. Timeline signals (`track`): `audio` cyan, `te
 | `--menu-shadow`, `--dialog-shadow` | Depth of menus and of dialogs |
 | `--tile-from`, `-to`, `-edge`, `-shadow` | Raised tool tiles |
 | `.headline` | Serif headline |
-| `menu-surface` | Menu surface: translucent, blurred, hairline border, short drop. The opener positions it |
+| `menu-surface` | Menu surface: plain white in light, translucent and blurred in dark, no border, short drop. The opener positions it |
 | `menu-item` | A 28px row, filled with `focus` under the pointer or keyboard; with `data-danger` it is red, and filled red with white text |
 | `tip-surface` | Tooltip with the same material and border |
 
